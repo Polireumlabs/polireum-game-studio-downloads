@@ -10,6 +10,12 @@ Choose the **x64.exe** for Windows, **arm64.dmg** for Apple silicon or **x64.dmg
 
 **Before installing** • The Windows beta is unsigned. Mac builds are ad hoc signed without Apple notarization. Your system may block installation. Keep security protections enabled. If the download is blocked, wait for a signed release. Check the installer against the SHA256SUMS.txt file included with the release. Back up existing projects before updating.
 
+## Keep Game Studio up to date
+
+Install v0.14.0-beta.1 or newer to enable automatic editor and gameplay updates. Earlier betas need a manual upgrade. Click the arrow beside the Game Studio logo to check now. Game Studio checks Polireum.dev and GitHub after launch and every six hours. Verified editor updates apply on the next launch, so you can finish your work first. Checking for updates uses no AI credits.
+
+For desktop platform changes, you may still need the installer. Save your .poli file, quit the app, then open the installer for your computer. The .pgu file is for Game Studio to use automatically.
+
 ![Beaconfall gameplay](beaconfall.jpg)
 
 ## Make your first game
