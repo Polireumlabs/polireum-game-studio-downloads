@@ -15,7 +15,7 @@ Choose the **x64.exe** for Windows, **arm64.dmg** for Apple silicon or **x64.dmg
 ## Make your first game
 
 1. Select **Create → Try Beaconfall · Free**. Click **Playtest**, then press Enter to skip the intro. Use WASD to move, Space to jump and Esc to return.
-2. For your own game, choose **Create → Offline** under Build engine. Pick a genre, describe the game and select **Build game**. Local editing, playtesting and HTML export are free.
+2. For your own game, open **Create** and turn on the **Offline** switch. Pick a genre, describe the game and select **Build game**. Local editing, playtesting and HTML export are free.
 3. **Save project** creates an editable .poli file. Export HTML to share a playable game. Only open trusted files. Check your exports for private recordings before sharing.
 4. Optional AI features use a [Polireum.dev](https://polireum.dev) account with prepaid API credits. Register on the website before signing in by email code in the app. Astra shows a maximum before submission. Each optional custom model adds up to 128 credits. Completed stages may be charged even if a subsequent stage fails. Check usage and recent models before retrying an interrupted request.
 
